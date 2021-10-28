@@ -3,5 +3,7 @@
 
 [Plugin Manual](https://opencpn-manuals.github.io/plugins/opencpn-plugins/0.1/index.html)
 
+[OpenCPN Manual](https://opencpn.org/wiki/dokuwiki/doku.php?id=opencpn:opencpn_user_manual)
+
 
 
